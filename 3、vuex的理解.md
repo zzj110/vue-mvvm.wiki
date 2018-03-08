@@ -1,4 +1,4 @@
-1.vue的五种属性：State、Getter、Mutation、Action、Module
+1.vuex的五种属性：State、Getter、Mutation、Action、Module
 
 2.vuex的State特性：* vuex就是一个仓库，仓库里面放了很多对象。其中state就是数据源存放地,对应于与一般的vue对象里面的data。
                   * state里面存放的数据是响应式的，vue组件从store中读取数据，若是store中的数据发生改变，依赖这个数据的组件也会发生
