@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+`<!DOCTYPE html>
 <html>
 <head>
     <title></title>
@@ -75,6 +75,7 @@
 </script>
 </body>
 </html>
+`
 
 beforecreated：el 和 data 并未初始化 
 created:完成了 data 数据的初始化，el没有
